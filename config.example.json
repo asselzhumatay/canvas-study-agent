@@ -1,0 +1,45 @@
+{
+  "canvasUrl": "https://canvas.example.edu",
+  "coursesRoot": "../Courses",
+  "timeZone": "America/New_York",
+  "daysAhead": 14,
+  "maxPerRun": 5,
+  "ignoreAssignments": ["Attendance"],
+  "print": {
+    "site": "https://print.example.edu",
+    "under": 30,
+    "optional": false
+  },
+  "notion": {
+    "dataSource": "collection://your-notion-data-source-id",
+    "firstMonday": "2030-01-07"
+  },
+  "courses": [
+    {
+      "name": "Corporate Finance",
+      "code": "FIN",
+      "folder": "Corporate Finance",
+      "match": ["FIN101", "Corporate Finance"],
+      "canvasId": null,
+      "draftAssignments": "never",
+      "why": "Example: the syllabus says no AI on assignments"
+    },
+    {
+      "name": "Marketing Strategy",
+      "code": "MKT",
+      "folder": "Marketing Strategy",
+      "match": ["MKT200", "Marketing Strategy"],
+      "canvasId": null,
+      "draftAssignments": "if-allowed",
+      "why": "Example: the syllabus allows AI only where an assignment says so"
+    }
+  ],
+  "notes": [
+    { "course": "Corporate Finance", "folder": "Corporate Finance" },
+    { "course": "Marketing Strategy", "folder": "Marketing Strategy" }
+  ],
+  "syllabusDates": [
+    { "class": "FIN", "type": "Project", "task": "Valuation memo", "due": "2030-02-14", "time": "5:00 PM", "note": "Only in the syllabus, not on Canvas" },
+    { "class": "MKT", "lecture": 9, "due": "2030-02-20", "note": "Guest speaker" }
+  ]
+}

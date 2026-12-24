@@ -1,0 +1,16 @@
+# Personal: your classes, course records and settings
+config.json
+state.json*
+sync.lock
+backups/
+
+# Course material and generated documents
+*.pdf
+*.docx
+*.doc
+*.pptx
+*.xlsx
+
+.env*
+.DS_Store
+node_modules/

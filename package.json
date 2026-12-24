@@ -1,0 +1,10 @@
+{
+  "name": "canvas-study-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Claude Code agent that checks Canvas, files course material, and prepares summaries within each class's AI rules",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "os": ["darwin"],
+  "scripts": { "test": "node --test" }
+}
